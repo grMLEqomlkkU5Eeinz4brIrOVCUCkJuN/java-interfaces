@@ -1,0 +1,1 @@
+Mandatory github repo containing source code that makes uses of interfaces as part of the java work shop
